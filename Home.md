@@ -1,3 +1,3 @@
 Welcome to the BladeAPI wiki!
 
-- Getting Started
+- [Everything(Temporary)](https://github.com/Acablade/BladeAPI/wiki/Everything(temporary))
